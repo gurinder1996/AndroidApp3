@@ -1,0 +1,18 @@
+[
+  { "id": 1, "name": "Helmet", "image": "category_helmet" },
+  { "id": 2, "name": "Jersey", "image": "category_jersey" },
+  { "id": 3, "name": "Gloves", "image": "category_gloves" },
+  { "id": 4, "name": "Shoes", "image": "category_shoes" },
+  { "id": 5, "name": "Shoulder Pads", "image": "category_shoulder_pads" },
+  { "id": 6, "name": "Pad Girdle", "image": "category_pad_girdle" },
+  { "id": 7, "name": "Football", "image": "category_football" },
+  { "id": 8, "name": "Outerwear", "image": "category_outerwear" },
+  { "id": 9, "name": "Ticket", "image": "category_ticket" },
+  { "id": 10, "name": "Trophy", "image": "category_trophy" },
+  { "id": 11, "name": "Energy Drink", "image": "category_energy_drink" },
+  { "id": 12, "name": "PPE Facemask", "image": "category_ppe_facemask" },
+  { "id": 13, "name": "Cheerleading Clothes", "image": "category_cheer_clothes" },
+  { "id": 14, "name": "Cheerleading Gear", "image": "category_cheer_gear" },
+  { "id": 15, "name": "Whistle", "image": "category_whistle" },
+  { "id": 16, "name": "Stopwatch", "image": "category_stopwatch" }
+]

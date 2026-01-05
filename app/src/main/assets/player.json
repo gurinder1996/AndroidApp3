@@ -1,0 +1,7 @@
+[
+  { "id": 1, "image": "player_1" },
+  { "id": 2, "image": "player_2" },
+  { "id": 3, "image": "player_3" },
+  { "id": 4, "image": "player_4" },
+  { "id": 5, "image": "player_5" }
+]
